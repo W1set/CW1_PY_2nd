@@ -1,0 +1,2 @@
+> mypy --disallow-untyped-defs *.py
+Success: no issues found in 7 source files
